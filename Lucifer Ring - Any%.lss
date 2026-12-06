@@ -15,7 +15,7 @@
     <CustomVariables />
   </Metadata>
   <Offset>00:00:00</Offset>
-  <AttemptCount>3</AttemptCount>
+  <AttemptCount>8</AttemptCount>
   <AttemptHistory>
     <Attempt id="1" started="12/04/2026 08:41:42" isStartedSynced="True" ended="12/04/2026 09:04:39" isEndedSynced="True">
       <RealTime>00:22:57.6884734</RealTime>
@@ -24,6 +24,13 @@
     <Attempt id="3" started="12/04/2026 15:19:09" isStartedSynced="True" ended="12/04/2026 15:41:25" isEndedSynced="True">
       <RealTime>00:22:16.5068538</RealTime>
     </Attempt>
+    <Attempt id="4" started="12/06/2026 07:37:19" isStartedSynced="True" ended="12/06/2026 07:41:35" isEndedSynced="True" />
+    <Attempt id="5" started="12/06/2026 07:41:55" isStartedSynced="True" ended="12/06/2026 07:52:22" isEndedSynced="True" />
+    <Attempt id="6" started="12/06/2026 07:52:47" isStartedSynced="True" ended="12/06/2026 07:53:18" isEndedSynced="True" />
+    <Attempt id="7" started="12/06/2026 07:53:28" isStartedSynced="True" ended="12/06/2026 08:06:01" isEndedSynced="True" />
+    <Attempt id="8" started="12/06/2026 08:11:30" isStartedSynced="True" ended="12/06/2026 08:32:50" isEndedSynced="True">
+      <RealTime>00:21:19.9628786</RealTime>
+    </Attempt>
   </AttemptHistory>
   <Segments>
     <Segment>
@@ -31,11 +38,11 @@
       <Icon />
       <SplitTimes>
         <SplitTime name="Personal Best">
-          <RealTime>00:04:02.7233278</RealTime>
+          <RealTime>00:04:02.6727222</RealTime>
         </SplitTime>
       </SplitTimes>
       <BestSegmentTime>
-        <RealTime>00:04:02.7233278</RealTime>
+        <RealTime>00:04:02.6727222</RealTime>
       </BestSegmentTime>
       <SegmentHistory>
         <Time id="1">
@@ -44,6 +51,15 @@
         <Time id="3">
           <RealTime>00:04:02.7233278</RealTime>
         </Time>
+        <Time id="5">
+          <RealTime>00:04:14.6572381</RealTime>
+        </Time>
+        <Time id="7">
+          <RealTime>00:04:05.4102943</RealTime>
+        </Time>
+        <Time id="8">
+          <RealTime>00:04:02.6727222</RealTime>
+        </Time>
       </SegmentHistory>
     </Segment>
     <Segment>
@@ -51,11 +67,11 @@
       <Icon />
       <SplitTimes>
         <SplitTime name="Personal Best">
-          <RealTime>00:10:00.6992876</RealTime>
+          <RealTime>00:09:50.8164795</RealTime>
         </SplitTime>
       </SplitTimes>
       <BestSegmentTime>
-        <RealTime>00:05:57.9759598</RealTime>
+        <RealTime>00:05:48.1437573</RealTime>
       </BestSegmentTime>
       <SegmentHistory>
         <Time id="1">
@@ -64,6 +80,12 @@
         <Time id="3">
           <RealTime>00:05:57.9759598</RealTime>
         </Time>
+        <Time id="7">
+          <RealTime>00:05:58.7099922</RealTime>
+        </Time>
+        <Time id="8">
+          <RealTime>00:05:48.1437573</RealTime>
+        </Time>
       </SegmentHistory>
     </Segment>
     <Segment>
@@ -71,7 +93,7 @@
       <Icon />
       <SplitTimes>
         <SplitTime name="Personal Best">
-          <RealTime>00:13:07.7598493</RealTime>
+          <RealTime>00:13:00.0475921</RealTime>
         </SplitTime>
       </SplitTimes>
       <BestSegmentTime>
@@ -84,6 +106,9 @@
         <Time id="3">
           <RealTime>00:03:07.0605617</RealTime>
         </Time>
+        <Time id="8">
+          <RealTime>00:03:09.2311126</RealTime>
+        </Time>
       </SegmentHistory>
     </Segment>
     <Segment>
@@ -91,11 +116,11 @@
       <Icon />
       <SplitTimes>
         <SplitTime name="Personal Best">
-          <RealTime>00:17:16.7409761</RealTime>
+          <RealTime>00:17:03.7202648</RealTime>
         </SplitTime>
       </SplitTimes>
       <BestSegmentTime>
-        <RealTime>00:04:06.3900773</RealTime>
+        <RealTime>00:04:03.6726727</RealTime>
       </BestSegmentTime>
       <SegmentHistory>
         <Time id="1">
@@ -104,6 +129,9 @@
         <Time id="3">
           <RealTime>00:04:08.9811268</RealTime>
         </Time>
+        <Time id="8">
+          <RealTime>00:04:03.6726727</RealTime>
+        </Time>
       </SegmentHistory>
     </Segment>
     <Segment>
@@ -111,18 +139,24 @@
       <Icon />
       <SplitTimes>
         <SplitTime name="Personal Best">
-          <RealTime>00:22:15.5060000</RealTime>
+          <RealTime>00:21:18.9620000</RealTime>
         </SplitTime>
       </SplitTimes>
       <BestSegmentTime>
-        <RealTime>00:04:21.1025538</RealTime>
+        <RealTime>00:04:15.2417352</RealTime>
       </BestSegmentTime>
       <SegmentHistory>
+        <Time id="0">
+          <RealTime>00:04:58.7650239</RealTime>
+        </Time>
         <Time id="1">
           <RealTime>00:04:21.1025538</RealTime>
         </Time>
         <Time id="3">
           <RealTime>00:04:59.7658777</RealTime>
+        </Time>
+        <Time id="8">
+          <RealTime>00:04:16.2426138</RealTime>
         </Time>
       </SegmentHistory>
     </Segment>
